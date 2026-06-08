@@ -1,5 +1,5 @@
 import pytest
-from app.main import add, subtract, greet
+from app.main import add, subtract, greet, multiply, is_even
 
 
 def test_add():
@@ -18,3 +18,13 @@ def test_greet():
 def test_greet_empty_name():
     with pytest.raises(ValueError):
         greet("")
+
+
+def test_multiply():
+    assert multiply(4, 5) == 20
+    assert multiply(0, 99) == 0
+
+
+def test_is_even():
+    assert is_even(4) is True
+    assert is_even(7) is False
