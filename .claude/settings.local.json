@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git init *)",
+      "Bash(git add *)",
+      "Bash(conda env *)",
+      "Read(//Users/lcc/anaconda3/**)",
+      "Read(//Users/lcc/miniconda3/envs/**)",
+      "Read(//Users/lcc/miniforge3/**)",
+      "Bash(__conda_exe env *)",
+      "Bash(conda info *)",
+      "Bash(find ~ -maxdepth 4 -name \"conda-meta\" -type d 2>/dev/null | head -10)"
+    ]
+  }
+}
